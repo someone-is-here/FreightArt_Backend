@@ -2,7 +2,7 @@
 
 1. **Clone the repository and create a virtual environment:**
    ```bash
-   git clone <your-repo-url>
+   git clone https://github.com/someone-is-here/FreightArt_Backend.git
    cd FrightArt
    python -m venv .venv
    source .venv/bin/activate   # On Windows: .venv\Scripts\activate
